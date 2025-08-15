@@ -76,20 +76,29 @@ body.internacional #navegacao a#internacional{
 #primario{
     width: 270px;
     float: left;
+    margin: 0 0 20px 195px ;
     background: blue;
 
 } 
 #segundario{
     width: 270px;
     float: left;
+    margin: 0 0 20px 15px;
     background: green;
 }
 #lateral{
     width: 180px;
     float: left;
+    margin: 0 0 20px -770px;
     background: pink;
 }
 
 #container-rodape{
-    
+    background: #294c71;
+    padding: 20px;
+}
+#rodape{
+    width: 750px;
+    margin: 0 auto;
+    color: #fff;
 }
